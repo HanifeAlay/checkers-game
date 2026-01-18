@@ -1,0 +1,58 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 16px 18px;
+  margin: 18px auto 14px;
+
+  max-width: 820px;
+
+  border-radius: 16px;
+
+  /* Tahtaya uygun koyu şerit */
+  background: rgba(20, 16, 12, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+.header__title {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.3px;
+  color: #fff;
+}
+
+.header__status {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.header__status--win {
+  color: #b9ffcc;
+}
+
+.header__btn {
+  border: none;
+  cursor: pointer;
+
+  padding: 10px 14px;
+  border-radius: 12px;
+
+  color: #111;
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #f2d7a2, #d9a86c);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.25);
+}
+
+.header__btn:hover {
+  transform: translateY(-1px);
+}
+
+.header__btn:active {
+  transform: translateY(0px);
+}

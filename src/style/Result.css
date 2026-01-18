@@ -1,0 +1,13 @@
+.resultBox {
+  margin-top: 16px;
+  background: rgba(0, 0, 0, 0.35);
+  padding: 14px 20px;
+  border-radius: 10px;
+  text-align: center;
+  color: #fff;
+}
+
+.resultBox h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
